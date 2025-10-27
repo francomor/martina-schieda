@@ -1,0 +1,50 @@
+# Cursor Rules for Martina Schieda Website
+
+## Project Overview
+This is a psychology blog website built with Next.js, featuring:
+- Client: Public blog with article listings
+- Admin panel: For managing blog posts and comments
+- Lexical editor: Rich text editor for blog posts
+
+## Tech Stack
+- Next.js 16.0.0
+- React 19
+- TypeScript
+- Lexical (rich text editor)
+- Supabase (database)
+- Vercel Blob (file storage)
+- Tailwind CSS
+- Radix UI components
+
+## Key Principles
+1. Always use TypeScript with proper types
+2. Follow Next.js App Router conventions
+3. Use server components by default, "use client" only when needed
+4. Implement proper error handling
+5. Ensure accessibility in UI components
+6. Use semantic HTML
+
+## Code Style
+- Use functional components
+- Prefer named exports
+- Use async/await for async operations
+- Use Tailwind CSS for styling
+- Keep components focused and reusable
+
+## Lexical Editor Guidelines
+- Code blocks use CodeNode and CodeHighlightNode
+- Images are uploaded to Vercel Blob
+- Markdown shortcuts are enabled
+- Rich text features: headings, lists, quotes, links
+
+## Database Schema
+- blog_posts: id, title, slug, content, excerpt, published_at, created_at, updated_at, status
+- comments: id, post_id, author_name, author_email, content, created_at, approved
+- admin_users: managed via Supabase Auth
+
+## Important Notes
+- Admin routes are protected by middleware
+- Environment variables required: SUPABASE_URL, SUPABASE_ANON_KEY
+- Images are stored on Vercel Blob
+- Content security: Use Supabase RLS policies
+
